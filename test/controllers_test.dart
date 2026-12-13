@@ -19,9 +19,9 @@ void main() {
   });
 
   group('DestinationRepository', () {
-    test('fetchAll returns seven destinations', () async {
+    test('fetchAll returns ten destinations', () async {
       final all = await DestinationRepositoryImpl().fetchAll();
-      expect(all.length, 7);
+      expect(all.length, 10);
     });
 
     test('search filters by query and category', () async {
@@ -29,9 +29,9 @@ void main() {
       final byName = await repo.search('petra');
       expect(byName.single.id, 'petra');
 
-      final heritage =
-          await repo.search('', category: DestCategory.heritage);
-      expect(heritage.every((d) => d.category == DestCategory.heritage), isTrue);
+      final heritage = await repo.search('', category: DestCategory.heritage);
+      expect(
+          heritage.every((d) => d.category == DestCategory.heritage), isTrue);
     });
 
     test('fetchById returns null for unknown id', () async {
