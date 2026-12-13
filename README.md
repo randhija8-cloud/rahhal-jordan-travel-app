@@ -20,6 +20,39 @@ planning, a toolkit, a demo booking flow and a passport of stamps and badges.
 - Destination photos in `assets/images/destinations/` are placeholders from the
   author's collection. Check the licence of any photo before publishing.
 
+## Features
+
+- **Discover Jordan:** ten destinations (Petra, Wadi Rum, Dead Sea, Jerash,
+  Ajloun, Amman, Aqaba, Umm Qais, Ma'in Hot Springs, As-Salt) with photos,
+  ratings, prices, best months, highlights and nearby places.
+- **Explore:** live search, category filters, sort and price/rating sheet, and
+  a List / Map toggle with tappable pins.
+- **Plan your trip:** add destinations to My Trip, drag to reorder, swipe to
+  remove, and edit travelers and travel style.
+- **Schedule and budget:** a day-by-day timeline from your start date and an
+  estimated cost with a spending breakdown.
+- **Packing list:** grouped checklist with progress and suggestions based on
+  your destinations.
+- **Travel toolkit:** weather forecast, currency converter, Arabic phrasebook,
+  travel guide, best seasons, compare destinations and a travel quiz.
+- **Demo bookings:** pick a date and guests, get a confirmation code, and
+  cancel from My bookings.
+- **Passport:** collect stamps for visited places and unlock badges.
+- **Account:** demo sign in / sign up, edit profile, dark mode, settings and
+  a searchable help center.
+- **Saved on device:** trip, favourites, bookings, packing list and settings
+  persist between launches.
+
+## Screenshots
+
+| Home | Explore | Details |
+|------|---------|---------|
+| ![Home](docs/screenshots/home.png) | ![Explore](docs/screenshots/explore.png) | ![Details](docs/screenshots/details.png) |
+
+| My Trip | Budget | Toolkit | Profile |
+|---------|--------|---------|---------|
+| ![My Trip](docs/screenshots/trip.png) | ![Budget](docs/screenshots/budget.png) | ![Toolkit](docs/screenshots/toolkit.png) | ![Profile](docs/screenshots/profile.png) |
+
 ## App flow
 
 ```
@@ -101,7 +134,7 @@ change a photo. If a file is missing, the app falls back to the painted
 ## Getting started
 
 ```bash
-flutter create . --platforms=android,ios   # only once, generates platform folders
+flutter create . --platforms=android,ios,web   # only once, generates platform folders
 flutter pub get
 flutter run
 ```
