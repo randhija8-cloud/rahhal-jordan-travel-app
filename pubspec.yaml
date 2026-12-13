@@ -1,0 +1,50 @@
+name: rahhal
+description: Rahhal - a cinematic travel guide to Jordan, built with Flutter, Provider and MVC.
+publish_to: "none"
+version: 2.0.0+2
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.2
+  get: ^4.6.6
+  sizer: ^2.0.15
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/destinations/
+  fonts:
+    # Cairo (SIL Open Font License): Latin and Arabic subsets share one family
+    # name each, and the theme uses Arabic as the fallback for missing glyphs.
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-400.ttf
+          weight: 400
+        - asset: assets/fonts/Cairo-600.ttf
+          weight: 600
+        - asset: assets/fonts/Cairo-700.ttf
+          weight: 700
+        - asset: assets/fonts/Cairo-800.ttf
+          weight: 800
+    - family: CairoArabic
+      fonts:
+        - asset: assets/fonts/CairoArabic-400.ttf
+          weight: 400
+        - asset: assets/fonts/CairoArabic-600.ttf
+          weight: 600
+        - asset: assets/fonts/CairoArabic-700.ttf
+          weight: 700
+        - asset: assets/fonts/CairoArabic-800.ttf
+          weight: 800
